@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Haus - Design Studio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1f1f1f;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            position: relative;
+        }
+
+        .container img {
+            width: 80%;
+            height: auto;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-top: 20px;
+            letter-spacing: 1px;
+        }
+
+        .content {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        .subtitle {
+            font-weight: normal;
+            margin-top: 5px;
+            font-size: 1rem;
+        }
+
+        .animation {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(45deg, #7a4f96, #1f004d);
+            border-radius: 50%;
+            animation: rotate 5s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% {
+                transform: translateX(-50%) rotate(0deg);
+            }
+            100% {
+                transform: translateX(-50%) rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="animation"></div>
+        <h1>We're Marc and Jacob from Haus, a design studio</h1>
+        <p class="content">We create beautiful, modern digital experiences</p>
+        <p class="subtitle">Let’s build something amazing together!</p>
+    </div>
+</body>
+
+</html>
